@@ -3,130 +3,116 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
     <meta name="description" content="Our goals at Freemail: what we are building, why, and what we will and will not do to get there." />
     <meta name="referrer" content="no-referrer" />
     <title>Our Goals: Freemail</title>
-    
-    <style>
-      :root {
-        color-scheme: light;
-        --bg: #fdf8ee; --surface: #ffffff; --surface-2: #fff6e6; --text: #132433; --dim: #5a6b7a;
-        --border: #e8dfd0; --accent: #e4572e; --accent-hover: #c94a26; --teal: #1b7a6b; --teal-soft: #e6f4f1;
-      }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          color-scheme: dark;
-          --bg: #0f1a24; --surface: #182a3a; --surface-2: #1e3448; --text: #fdf8ee; --dim: #9ab0c2;
-          --border: #2a4258; --accent: #ff6b42; --accent-hover: #ff7f5e; --teal: #2ec4a6; --teal-soft: #14332e;
-        }
-      }
-      * { box-sizing: border-box; }
-      html, body { margin: 0; padding: 0; }
-      body {
-        font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-        background: var(--bg); color: var(--text); line-height: 1.6;
-        -webkit-font-smoothing: antialiased;
-      }
-      .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
-      .serif { font-family: Georgia, "Times New Roman", serif; font-weight: 400; }
-      header.site { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; }
-      .wordmark { display: inline-flex; align-items: center; gap: 10px;  font-size: 28px; color: var(--text); text-decoration: none; }
-      .wordmark-logo { width: 32px; height: 32px; flex: none; }
-      .wordmark .dot { color: var(--accent); }
-      nav.site { display: flex; align-items: center; gap: 18px; font-size: 15px; }
-      nav.site a { color: var(--dim); text-decoration: none; font-weight: 600; }
-      nav.site a:hover { color: var(--accent); }
-      h1 { font-size: clamp(32px, 6vw, 44px); margin: 26px 0 4px; letter-spacing: -0.01em; }
-      .lede { color: var(--dim); font-size: 17px; margin: 0 0 30px; }
-      .goal {
-        background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
-        padding: 22px; margin: 0 0 16px;
-      }
-      .goal h2 { font-size: 20px; margin: 0 0 6px; }
-      .goal p { margin: 0; color: var(--dim); font-size: 16px; }
-      .tag {
-        display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.04em;
-        text-transform: uppercase; border-radius: 999px; padding: 3px 10px; margin-bottom: 10px;
-      }
-      .tag.now { background: var(--teal-soft); color: var(--teal); }
-      .tag.next { background: var(--surface-2); color: var(--accent); }
-      .never { background: var(--surface-2); border-radius: 16px; padding: 22px; margin-top: 30px; }
-      .never h2 { font-size: 20px; margin: 0 0 8px; }
-      .never ul { padding-left: 22px; margin: 0; }
-      .never li { color: var(--dim); font-size: 16px; margin: 6px 0; }
-      .never li strong { color: var(--text); }
-      footer.site {
-        border-top: 1px solid var(--border); margin-top: 48px; padding: 24px 0 40px;
-        color: var(--dim); font-size: 14px; display: flex; flex-wrap: wrap; gap: 10px 26px;
-        align-items: center; justify-content: space-between;
-      }
-      footer.site .links { display: flex; gap: 22px; flex-wrap: wrap; }
-      footer.site a { color: var(--dim); text-decoration: none; font-weight: 600; }
-      footer.site a:hover { color: var(--accent); }
-    </style>
-      <link rel="icon" type="image/svg+xml" href="logo.svg" />
+    <link rel="icon" type="image/svg+xml" href="logo.svg" />
+    <link rel="stylesheet" href="assets/site.css" />
   </head>
   <body>
-    <div class="wrap">
-      <header class="site">
-        <a class="wordmark serif" href="index.html"><img class="wordmark-logo" src="logo.svg" alt="" width="32" height="32" />Freemail<span class="dot">.</span></a>
-        <nav class="site" aria-label="Site">
-          <a href="terms.html">Terms</a>
-          <a href="privacy.html">Privacy</a>
-          <a href="https://mail.freemail.ng/">Sign in</a>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="topbar">
+      <div class="shell topbar__inner">
+        <a class="brand" href="index.html" aria-label="Freemail home">
+          <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+            <rect width="32" height="32" rx="9" fill="currentColor" />
+            <rect x="7.6" y="10.2" width="16.8" height="11.6" rx="2" fill="none" stroke="#132433" stroke-width="1.8" />
+            <path d="M8.4 11.4 16 17l7.6-5.6" fill="none" stroke="#132433" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>freemail<span class="brand__dot">.</span>ng</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <a href="index.html#features">Features</a>
+          <a href="index.html#smtp">Transactional SMTP</a>
+          <a href="index.html#privacy">Privacy</a>
+          <a href="goals.html">Our goals</a>
         </nav>
-      </header>
 
-      <main>
-        <h1 class="serif">Our Goals</h1>
-        <p class="lede">Freemail exists for one simple reason: email should belong to the person who uses it, not to an advertising company. Everything below is what we are building towards, in plain language. Where a goal is live today we say so; where it is still ahead of us, we say that too.</p>
+        <div class="topbar__actions">
+          <a class="btn btn--ghost btn--sm" href="https://mail.freemail.ng/">Sign in</a>
+          <a class="btn btn--brand btn--sm" href="https://mail.freemail.ng/">Create account</a>
 
-        <div class="goal">
-          <span class="tag now">Live today</span>
-          <h2>1. Email that&rsquo;s yours</h2>
-          <p>Your address, your mail, your data. No lock-in tricks: you can use your own apps over IMAP &amp; SMTP, bring your own domain, and take your mail with you. We run Freemail on infrastructure we operate ourselves, so your inbox is not sitting in an ad company&rsquo;s data centre.</p>
+          <details class="menu">
+            <summary aria-label="Menu">
+              <svg class="menu__open" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" /></svg>
+              <svg class="menu__close" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" /></svg>
+            </summary>
+            <div class="menu__panel">
+              <nav class="menu__nav" aria-label="Site">
+                <a href="goals.html">Our goals</a>
+                <a href="privacy.html">Privacy policy</a>
+                <a href="terms.html">Terms</a>
+                <a class="btn btn--ghost btn--block" href="https://mail.freemail.ng/">Sign in</a>
+                <a class="btn btn--brand btn--block" href="https://mail.freemail.ng/">Create account</a>
+              </nav>
+            </div>
+          </details>
         </div>
+      </div>
+    </header>
 
-        <div class="goal">
-          <span class="tag now">Live today</span>
-          <h2>2. Private by default, not by settings page</h2>
-          <p>No ads. No trackers. No third-party analytics. No human reading your mail, and no using your messages to build a profile of you. Your mail content and attachments are encrypted on our servers, our backups are encrypted too, and our business will never be selling data, there is nothing here to sell it to. Our full promise is written down in our <a href="privacy.html">Privacy Policy</a> and our <a href="terms.html">Terms</a>.</p>
-        </div>
+    <main class="legal" id="main">
+      <div class="shell shell--narrow">
+        <span class="eyebrow">What we are building</span>
+        <h1 class="legal__title">Our <span class="serif"><em>goals</em></span>.</h1>
+        <p class="legal__meta">
+          Freemail exists for one simple reason: email should belong to the person who uses it,
+          not to an advertising company. Everything below is what we are building towards, in
+          plain language. Where a goal is live today we say so; where it is still ahead of us,
+          we say that too.
+        </p>
 
-        <div class="goal">
-          <span class="tag now">Live today</span>
-          <h2>3. Mail you can trust</h2>
-          <p>Spam, phishing and fake senders make email worse for everyone. Freemail authenticates mail properly (SPF, DKIM and DMARC, published and checked), scores spam automatically, and checks links for danger before you click them, and we hold our own outgoing mail to the same standard, with strict send limits so Freemail addresses stay trusted everywhere else.</p>
-        </div>
+        <div class="goal-list">
+          <article class="goal">
+            <span class="goal__tag goal__tag--now">Live today</span>
+            <h2>1. Email that&rsquo;s yours</h2>
+            <p>Your address, your mail, your data. No lock-in tricks: you can use your own apps over IMAP &amp; SMTP, bring your own domain, and take your mail with you. We run Freemail on infrastructure we operate ourselves, so your inbox is not sitting in an ad company&rsquo;s data centre.</p>
+          </article>
 
-        <div class="goal">
-          <span class="tag now">Live today</span>
-          <h2>4. A complete suite that stays simple</h2>
-          <p>Mail, contacts, tasks and notes: one account, one sign-in, nothing you don&rsquo;t need.</p> Fast on the web, working in the mail app you already use, and set up in under a minute.</p>
-        </div>
+          <article class="goal">
+            <span class="goal__tag goal__tag--now">Live today</span>
+            <h2>2. Private by default, not by settings page</h2>
+            <p>No ads. No trackers. No third-party analytics. No human reading your mail, and no using your messages to build a profile of you. Your mail content and attachments are encrypted on our servers, our backups are encrypted too, and our business will never be selling data, there is nothing here to sell it to. Our full promise is written down in our <a href="privacy.html">Privacy Policy</a> and our <a href="terms.html">Terms</a>.</p>
+          </article>
 
-        <div class="goal">
-          <span class="tag now">Live today</span>
-          <h2>5. Your own domain, made easy</h2>
-          <p>Anyone, a person, a family, a small business, should be able to run mail on a domain they own without becoming a mail administrator. Link your domain, we generate the records, and mailboxes, aliases and groups just work.</p>
-        </div>
+          <article class="goal">
+            <span class="goal__tag goal__tag--now">Live today</span>
+            <h2>3. Mail you can trust</h2>
+            <p>Spam, phishing and fake senders make email worse for everyone. Freemail authenticates mail properly (SPF, DKIM and DMARC, published and checked), scores spam automatically, and checks links for danger before you click them, and we hold our own outgoing mail to the same standard, with strict send limits so Freemail addresses stay trusted everywhere else.</p>
+          </article>
 
-        <div class="goal">
-          <span class="tag next">Working towards</span>
-          <h2>6. Your choice of where your data lives</h2>
-          <p>Today, Freemail mail is stored on our production servers in Europe. Our goal is to let you choose your data&rsquo;s home region when you sign up, and to be honest until then: a region choice is only real when your data actually lives there, so we will not print the claim before the servers exist.</p>
-        </div>
+          <article class="goal">
+            <span class="goal__tag goal__tag--now">Live today</span>
+            <h2>4. A complete suite that stays simple</h2>
+            <p>Mail, contacts, tasks and notes: one account, one sign-in, nothing you don&rsquo;t need. Fast on the web, working in the mail app you already use, and set up in under a minute.</p>
+          </article>
 
-        <div class="goal">
-          <span class="tag next">Working towards</span>
-          <h2>7. Freemail in your pocket</h2>
-          <p>The web product comes first. Next, a proper mobile app with the same promise: your mail, private and encrypted, with the same account and the same recovery key.</p>
-        </div>
+          <article class="goal">
+            <span class="goal__tag goal__tag--now">Live today</span>
+            <h2>5. Your own domain, made easy</h2>
+            <p>Anyone, a person, a family, a small business, should be able to run mail on a domain they own without becoming a mail administrator. Link your domain, we generate the records, and mailboxes, aliases and groups just work.</p>
+          </article>
 
-        <div class="goal">
-          <span class="tag next">Working towards</span>
-          <h2>8. Sustainable without selling you</h2>
-          <p>Freemail is free to start. Our goal is to keep it that way for ordinary use and to pay for the service the honest way, with paid extras for people and businesses who need more, never with advertising, tracking or your data.</p>
+          <article class="goal">
+            <span class="goal__tag goal__tag--next">Working towards</span>
+            <h2>6. Your choice of where your data lives</h2>
+            <p>Today, Freemail mail is stored on our production servers in Europe. Our goal is to let you choose your data&rsquo;s home region when you sign up, and to be honest until then: a region choice is only real when your data actually lives there, so we will not print the claim before the servers exist.</p>
+          </article>
+
+          <article class="goal">
+            <span class="goal__tag goal__tag--next">Working towards</span>
+            <h2>7. Freemail in your pocket</h2>
+            <p>The web product comes first. Next, a proper mobile app with the same promise: your mail, private and encrypted, with the same account and the same recovery key.</p>
+          </article>
+
+          <article class="goal">
+            <span class="goal__tag goal__tag--next">Working towards</span>
+            <h2>8. Sustainable without selling you</h2>
+            <p>Freemail is free to start. Our goal is to keep it that way for ordinary use and to pay for the service the honest way, with paid extras for people and businesses who need more, never with advertising, tracking or your data.</p>
+          </article>
         </div>
 
         <div class="never">
@@ -139,19 +125,64 @@
           </ul>
         </div>
 
-        <p style="color: var(--dim); font-size: 16px; margin-top: 30px;">Built with love for privacy lovers: your mail stays private, encrypted, and yours. Questions about any of this: <a href="mailto:abuse@freemail.ng">abuse@freemail.ng</a>.</p>
-      </main>
+        <p>
+          Built with love for privacy lovers: your mail stays private, encrypted, and yours.
+          Questions about any of this: <a href="mailto:abuse@freemail.ng">abuse@freemail.ng</a>.
+        </p>
+      </div>
+    </main>
 
-      <footer class="site">
-        <span>&copy; 2026 Freemail</span>
-        <span class="links">
-          <a href="index.html">Home</a>
-          <a href="goals.html">Our Goals</a>
-          <a href="terms.html">Terms</a>
-          <a href="privacy.html">Privacy</a>
-          <span>Report abuse: <a href="mailto:abuse@freemail.ng">abuse@freemail.ng</a></span>
-        </span>
-      </footer>
-    </div>
+    <footer class="foot">
+      <div class="shell">
+        <div class="foot__grid">
+          <div>
+            <a class="brand brand--on-deep" href="index.html" aria-label="Freemail home">
+              <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+                <rect width="32" height="32" rx="9" fill="currentColor" />
+                <rect x="7.6" y="10.2" width="16.8" height="11.6" rx="2" fill="none" stroke="#132433" stroke-width="1.8" />
+                <path d="M8.4 11.4 16 17l7.6-5.6" fill="none" stroke="#132433" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>freemail<span class="brand__dot">.</span>ng</span>
+            </a>
+            <p class="foot__tag">Private email on infrastructure we run ourselves. No ads, no tracking, no IP logs.</p>
+          </div>
+
+          <div>
+            <h4>Product</h4>
+            <ul>
+              <li><a href="index.html#features">Features</a></li>
+              <li><a href="index.html#smtp">Transactional SMTP</a></li>
+              <li><a href="index.html#features">Custom domains</a></li>
+              <li><a href="index.html#smtp">IMAP &amp; SMTP setup</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Trust</h4>
+            <ul>
+              <li><a href="goals.html">Our goals</a></li>
+              <li><a href="privacy.html">Privacy policy</a></li>
+              <li><a href="terms.html">Terms</a></li>
+              <li><a href="mailto:abuse@freemail.ng">Report abuse</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Contact</h4>
+            <ul>
+              <li><a href="https://mail.freemail.ng/">Mail app</a></li>
+              <li><a href="https://mail.freemail.ng/">Sign in</a></li>
+              <li><a href="https://mail.freemail.ng/">Create account</a></li>
+              <li><a href="mailto:abuse@freemail.ng">abuse@freemail.ng</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="foot__base">
+          <span>&copy; 2026 Freemail. Built and run in-house.</span>
+          <span>Made for people, not for adverts.</span>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

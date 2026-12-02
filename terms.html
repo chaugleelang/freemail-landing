@@ -3,81 +3,75 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
     <meta name="description" content="Freemail terms of service (v2): the detailed terms: your account, acceptable use, limits and quotas, custom domains, and exactly what we collect and why." />
     <meta name="referrer" content="no-referrer" />
     <title>Terms of Service: Freemail</title>
-    
-    <style>
-      :root {
-        color-scheme: light;
-        --bg: #fdf8ee; --surface: #ffffff; --text: #132433; --dim: #5a6b7a;
-        --border: #e8dfd0; --accent: #e4572e; --accent-hover: #c94a26;
-      }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          color-scheme: dark;
-          --bg: #0f1a24; --surface: #182a3a; --text: #fdf8ee; --dim: #9ab0c2;
-          --border: #2a4258; --accent: #ff6b42; --accent-hover: #ff7f5e;
-        }
-      }
-      * { box-sizing: border-box; }
-      html, body { margin: 0; padding: 0; }
-      body {
-        font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-        background: var(--bg); color: var(--text); line-height: 1.6;
-        -webkit-font-smoothing: antialiased;
-      }
-      .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
-      .serif { font-family: Georgia, "Times New Roman", serif; font-weight: 400; }
-      header.site { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; }
-      .wordmark { display: inline-flex; align-items: center; gap: 10px;  font-size: 28px; color: var(--text); text-decoration: none; }
-      .wordmark-logo { width: 32px; height: 32px; flex: none; }
-      .wordmark .dot { color: var(--accent); }
-      nav.site { display: flex; align-items: center; gap: 18px; font-size: 15px; }
-      nav.site a { color: var(--dim); text-decoration: none; font-weight: 600; }
-      nav.site a:hover { color: var(--accent); }
-      h1 { font-size: clamp(32px, 6vw, 44px); margin: 26px 0 4px; letter-spacing: -0.01em; }
-      .version { color: var(--dim); font-size: 14px; margin: 0 0 30px; }
-      h2 { font-size: 20px; margin: 34px 0 8px; }
-      h3 { font-size: 17px; margin: 20px 0 6px; }
-      p, li { font-size: 16px; color: var(--text); }
-      p.dim, li { color: var(--dim); }
-      p strong, li strong { color: var(--text); }
-      ul { padding-left: 22px; }
-      li { margin: 6px 0; }
-      table.collect { width: 100%; border-collapse: collapse; margin: 12px 0 4px; font-size: 15px; }
-      table.collect th, table.collect td { text-align: left; vertical-align: top; padding: 9px 10px; border: 1px solid var(--border); }
-      table.collect th { color: var(--text); background: var(--surface); }
-      table.collect td { color: var(--dim); }
-      table.collect td strong { color: var(--text); }
-      footer.site {
-        border-top: 1px solid var(--border); margin-top: 48px; padding: 24px 0 40px;
-        color: var(--dim); font-size: 14px; display: flex; flex-wrap: wrap; gap: 10px 26px;
-        align-items: center; justify-content: space-between;
-      }
-      footer.site .links { display: flex; gap: 22px; flex-wrap: wrap; }
-      footer.site a { color: var(--dim); text-decoration: none; font-weight: 600; }
-      footer.site a:hover { color: var(--accent); }
-    </style>
-      <link rel="icon" type="image/svg+xml" href="logo.svg" />
+    <link rel="icon" type="image/svg+xml" href="logo.svg" />
+    <link rel="stylesheet" href="assets/site.css" />
   </head>
   <body>
-    <div class="wrap">
-      <header class="site">
-        <a class="wordmark serif" href="index.html"><img class="wordmark-logo" src="logo.svg" alt="" width="32" height="32" />Freemail<span class="dot">.</span></a>
-        <nav class="site" aria-label="Site">
-          <a href="goals.html">Our Goals</a>
-          <a href="privacy.html">Privacy</a>
-          <a href="https://mail.freemail.ng/">Sign in</a>
-        </nav>
-      </header>
+    <a class="skip" href="#main">Skip to content</a>
 
-      <main>
-        <h1 class="serif">Terms of Service</h1>
-        <p class="version">Version 2 &middot; Effective 4 November 2026 &middot; Plain language, in detail. By creating or using a Freemail account you agree to these terms and to the <a href="privacy.html">Privacy Policy</a>. Material changes will be announced in the app before they take effect.</p>
+    <header class="topbar">
+      <div class="shell topbar__inner">
+        <a class="brand" href="index.html" aria-label="Freemail home">
+          <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+            <rect width="32" height="32" rx="9" fill="currentColor" />
+            <rect x="7.6" y="10.2" width="16.8" height="11.6" rx="2" fill="none" stroke="#132433" stroke-width="1.8" />
+            <path d="M8.4 11.4 16 17l7.6-5.6" fill="none" stroke="#132433" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>freemail<span class="brand__dot">.</span>ng</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <a href="index.html#features">Features</a>
+          <a href="index.html#smtp">Transactional SMTP</a>
+          <a href="index.html#privacy">Privacy</a>
+          <a href="goals.html">Our goals</a>
+        </nav>
+
+        <div class="topbar__actions">
+          <a class="btn btn--ghost btn--sm" href="https://mail.freemail.ng/">Sign in</a>
+          <a class="btn btn--brand btn--sm" href="https://mail.freemail.ng/">Create account</a>
+
+          <details class="menu">
+            <summary aria-label="Menu">
+              <svg class="menu__open" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" /></svg>
+              <svg class="menu__close" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" /></svg>
+            </summary>
+            <div class="menu__panel">
+              <nav class="menu__nav" aria-label="Site">
+                <a href="goals.html">Our goals</a>
+                <a href="privacy.html">Privacy policy</a>
+                <a href="terms.html">Terms</a>
+                <a class="btn btn--ghost btn--block" href="https://mail.freemail.ng/">Sign in</a>
+                <a class="btn btn--brand btn--block" href="https://mail.freemail.ng/">Create account</a>
+              </nav>
+            </div>
+          </details>
+        </div>
+      </div>
+    </header>
+
+    <main class="legal" id="main">
+      <div class="shell shell--narrow">
+        <span class="eyebrow">The agreement</span>
+        <h1 class="legal__title">Terms of <span class="serif"><em>service</em></span>.</h1>
+        <p class="legal__meta">
+          Version 2 &middot; Effective 4 November 2026 &middot; Plain language, in detail. By
+          creating or using a Freemail account you agree to these terms and to the
+          <a href="privacy.html">Privacy Policy</a>. Material changes will be announced in the
+          app before they take effect.
+        </p>
 
         <h2>1. What Freemail is</h2>
-        <p class="dim">Freemail is an email service: mailboxes, contacts, tasks and notes, operated by the Freemail team on infrastructure we run ourselves. Freemail is built for privacy: no ads, no tracking, and no reading your mail. What we are building towards, in full, is on our <a href="goals.html">Our Goals</a> page.</p>
+        <p>
+          Freemail is an email service: mailboxes, contacts, tasks and notes, operated by the
+          Freemail team on infrastructure we run ourselves. Freemail is built for privacy: no ads,
+          no tracking, and no reading your mail. What we are building towards, in full, is on our
+          <a href="goals.html">Our Goals</a> page.
+        </p>
 
         <h2>2. Your account</h2>
         <ul>
@@ -108,7 +102,10 @@
         </ul>
 
         <h2>5. Limits and quotas</h2>
-        <p class="dim">These limits exist to keep Freemail mail trusted by the rest of the internet. They apply to mail sent to outside addresses; mail between Freemail addresses is unlimited.</p>
+        <p>
+          These limits exist to keep Freemail mail trusted by the rest of the internet. They apply
+          to mail sent to outside addresses; mail between Freemail addresses is unlimited.
+        </p>
         <ul>
           <li><strong>Sending:</strong> 30 messages per hour, 500 per day, 2,000 per week and 5,000 per month, on rolling windows.</li>
           <li><strong>Storage:</strong> 500&nbsp;MB per account by default.</li>
@@ -117,9 +114,12 @@
         </ul>
 
         <h2>6. What we collect, and what we never collect</h2>
-        <p class="dim">This is the short, complete list. The <a href="privacy.html">Privacy Policy</a> is the detailed version and controls if the two ever differ.</p>
+        <p>
+          This is the short, complete list. The <a href="privacy.html">Privacy Policy</a> is the
+          detailed version and controls if the two ever differ.
+        </p>
         <table class="collect">
-          <tr><th style="width:34%">What we collect</th><th>Why, and for how long</th></tr>
+          <tr><th style="width: 34%">What we collect</th><th>Why, and for how long</th></tr>
           <tr><td><strong>Account data</strong></td><td>Your name, email address, a securely hashed password (never plain text), your settings, and, if you turn them on, your two-factor secret and recovery material, stored encrypted. Kept while your account exists.</td></tr>
           <tr><td><strong>Your content</strong></td><td>Your messages and attachments, contacts, tasks, notes, signatures, filters and folders, the things the service exists to hold for you. Message bodies and attachments are encrypted on our servers. Kept until you delete them; Trash and Spam purge automatically after 7 days by default.</td></tr>
           <tr><td><strong>Security &amp; activity records</strong></td><td>Sign-in attempts, session records, the IP address a request arrives from, and an audit log of account activity (sends, deliveries, settings changes). These exist to stop abuse and to let you review your own account&rsquo;s history. Kept 90 days by default, then deleted.</td></tr>
@@ -134,7 +134,12 @@
           <li>No reading your mail by a human, and no using message content for advertising, profiling or training models.</li>
           <li>No location tracking beyond the IP address a connection arrives from, which is used only for security and rate limiting.</li>
         </ul>
-        <p class="dim">Email only works by talking to other mail servers: when you send to an outside address, that message goes to the recipient&rsquo;s provider, as with any email service. Beyond that necessary delivery, your data stays on infrastructure we operate. If the law ever compels disclosure, we would have to comply, that has not happened to date.</p>
+        <p>
+          Email only works by talking to other mail servers: when you send to an outside address,
+          that message goes to the recipient&rsquo;s provider, as with any email service. Beyond
+          that necessary delivery, your data stays on infrastructure we operate. If the law ever
+          compels disclosure, we would have to comply, that has not happened to date.
+        </p>
 
         <h2>7. Custom domains</h2>
         <ul>
@@ -145,10 +150,23 @@
         </ul>
 
         <h2>8. Your mail and your content</h2>
-        <p class="dim">Your messages and content are yours. You grant us only the limited right to store, copy and transmit them as needed to run the service for you, delivering mail, showing it back to you, backing it up, and scanning it automatically for spam and dangerous links. We do not read your mail, sell it, or use it for advertising. Automated systems process mail for delivery, spam scoring and link-safety checks; that machine processing is part of how the service works, and it is described in the <a href="privacy.html">Privacy Policy</a>.</p>
+        <p>
+          Your messages and content are yours. You grant us only the limited right to store, copy and
+          transmit them as needed to run the service for you, delivering mail, showing it back to you,
+          backing it up, and scanning it automatically for spam and dangerous links. We do not read
+          your mail, sell it, or use it for advertising. Automated systems process mail for delivery,
+          spam scoring and link-safety checks; that machine processing is part of how the service
+          works, and it is described in the <a href="privacy.html">Privacy Policy</a>.
+        </p>
 
         <h2>9. Availability and backups</h2>
-        <p class="dim">We work to keep Freemail up and your mail safe, including encrypted daily backups kept on a rolling basis, but the service is provided <strong>&ldquo;as is&rdquo;</strong>, without a guarantee of uninterrupted availability or a promise that no message will ever be lost. A deleted message may persist in an encrypted backup until that backup rotates out. Keep your own copies of anything irreplaceable.</p>
+        <p>
+          We work to keep Freemail up and your mail safe, including encrypted daily backups kept on a
+          rolling basis, but the service is provided <strong>&ldquo;as is&rdquo;</strong>, without a
+          guarantee of uninterrupted availability or a promise that no message will ever be lost. A
+          deleted message may persist in an encrypted backup until that backup rotates out. Keep your
+          own copies of anything irreplaceable.
+        </p>
 
         <h2>10. Suspension and closure</h2>
         <ul>
@@ -159,25 +177,82 @@
         </ul>
 
         <h2>11. Liability</h2>
-        <p class="dim">To the extent the law allows, Freemail is not liable for indirect or consequential losses arising from use of the service, including loss of messages or business, and our total liability is limited to the amount you paid us in the twelve months before the claim (which, while Freemail is free, is zero). Nothing in these terms limits liability that cannot lawfully be limited.</p>
+        <p>
+          To the extent the law allows, Freemail is not liable for indirect or consequential losses
+          arising from use of the service, including loss of messages or business, and our total
+          liability is limited to the amount you paid us in the twelve months before the claim (which,
+          while Freemail is free, is zero). Nothing in these terms limits liability that cannot
+          lawfully be limited.
+        </p>
 
         <h2>12. Changes to these terms</h2>
-        <p class="dim">If these terms change in a way that matters, we&rsquo;ll announce it in the app before the change takes effect and update the version and date on this page. Continuing to use Freemail after a change takes effect means you accept it. If you don&rsquo;t accept a change, you can stop using the service and close your account.</p>
+        <p>
+          If these terms change in a way that matters, we&rsquo;ll announce it in the app before the
+          change takes effect and update the version and date on this page. Continuing to use Freemail
+          after a change takes effect means you accept it. If you don&rsquo;t accept a change, you can
+          stop using the service and close your account.
+        </p>
 
         <h2>13. Contact</h2>
-        <p class="dim">Questions about these terms, privacy requests (a copy of your data, a correction, deletion), and abuse reports: <a href="mailto:abuse@freemail.ng">abuse@freemail.ng</a>. See also our <a href="privacy.html">Privacy Policy</a> and <a href="goals.html">Our Goals</a>.</p>
-      </main>
+        <p>
+          Questions about these terms, privacy requests (a copy of your data, a correction, deletion),
+          and abuse reports: <a href="mailto:abuse@freemail.ng">abuse@freemail.ng</a>. See also our
+          <a href="privacy.html">Privacy Policy</a> and <a href="goals.html">Our Goals</a>.
+        </p>
+      </div>
+    </main>
 
-      <footer class="site">
-        <span>&copy; 2026 Freemail</span>
-        <span class="links">
-          <a href="index.html">Home</a>
-          <a href="goals.html">Our Goals</a>
-          <a href="terms.html">Terms</a>
-          <a href="privacy.html">Privacy</a>
-          <span>Report abuse: <a href="mailto:abuse@freemail.ng">abuse@freemail.ng</a></span>
-        </span>
-      </footer>
-    </div>
+    <footer class="foot">
+      <div class="shell">
+        <div class="foot__grid">
+          <div>
+            <a class="brand brand--on-deep" href="index.html" aria-label="Freemail home">
+              <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+                <rect width="32" height="32" rx="9" fill="currentColor" />
+                <rect x="7.6" y="10.2" width="16.8" height="11.6" rx="2" fill="none" stroke="#132433" stroke-width="1.8" />
+                <path d="M8.4 11.4 16 17l7.6-5.6" fill="none" stroke="#132433" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>freemail<span class="brand__dot">.</span>ng</span>
+            </a>
+            <p class="foot__tag">Private email on infrastructure we run ourselves. No ads, no tracking, no IP logs.</p>
+          </div>
+
+          <div>
+            <h4>Product</h4>
+            <ul>
+              <li><a href="index.html#features">Features</a></li>
+              <li><a href="index.html#smtp">Transactional SMTP</a></li>
+              <li><a href="index.html#features">Custom domains</a></li>
+              <li><a href="index.html#smtp">IMAP &amp; SMTP setup</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Trust</h4>
+            <ul>
+              <li><a href="goals.html">Our goals</a></li>
+              <li><a href="privacy.html">Privacy policy</a></li>
+              <li><a href="terms.html">Terms</a></li>
+              <li><a href="mailto:abuse@freemail.ng">Report abuse</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Contact</h4>
+            <ul>
+              <li><a href="https://mail.freemail.ng/">Mail app</a></li>
+              <li><a href="https://mail.freemail.ng/">Sign in</a></li>
+              <li><a href="https://mail.freemail.ng/">Create account</a></li>
+              <li><a href="mailto:abuse@freemail.ng">abuse@freemail.ng</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="foot__base">
+          <span>&copy; 2026 Freemail. Built and run in-house.</span>
+          <span>Made for people, not for adverts.</span>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

@@ -6,6 +6,8 @@ Plain HTML and CSS. No JavaScript, no build step, no external fonts or trackers.
 - `goals.html`: what we are building and what we will never do
 - `privacy.html`: privacy policy
 - `terms.html`: terms of service
+- `assets/site.css`: the only stylesheet, shared by every page
+- `assets/fonts/`: self-hosted Inter Tight and Instrument Serif (latin subsets)
 - `logo.svg`, `bimi.svg`: logo files
 
 ## Scope

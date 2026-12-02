@@ -3,67 +3,68 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
     <meta name="description" content="Freemail privacy policy (v2): exactly what we collect, what automated systems do with mail, how your mail is encrypted, how long things are kept, and what we never do." />
     <meta name="referrer" content="no-referrer" />
     <title>Privacy Policy: Freemail</title>
-    
-    <style>
-      :root {
-        color-scheme: light;
-        --bg: #fdf8ee; --surface: #ffffff; --text: #132433; --dim: #5a6b7a;
-        --border: #e8dfd0; --accent: #e4572e; --accent-hover: #c94a26;
-      }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          color-scheme: dark;
-          --bg: #0f1a24; --surface: #182a3a; --text: #fdf8ee; --dim: #9ab0c2;
-          --border: #2a4258; --accent: #ff6b42; --accent-hover: #ff7f5e;
-        }
-      }
-      * { box-sizing: border-box; }
-      html, body { margin: 0; padding: 0; }
-      body {
-        font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-        background: var(--bg); color: var(--text); line-height: 1.6;
-        -webkit-font-smoothing: antialiased;
-      }
-      .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
-      .serif { font-family: Georgia, "Times New Roman", serif; font-weight: 400; }
-      header.site { display: flex; align-items: center; justify-content: space-between; padding: 20px 0; }
-      .wordmark { display: inline-flex; align-items: center; gap: 10px;  font-size: 28px; color: var(--text); text-decoration: none; }
-      .wordmark-logo { width: 32px; height: 32px; flex: none; }
-      .wordmark .dot { color: var(--accent); }
-      nav.site a { color: var(--dim); text-decoration: none; font-weight: 600; font-size: 15px; }
-      nav.site a:hover { color: var(--accent); }
-      h1 { font-size: clamp(32px, 6vw, 44px); margin: 26px 0 4px; letter-spacing: -0.01em; }
-      .version { color: var(--dim); font-size: 14px; margin: 0 0 30px; }
-      h2 { font-size: 20px; margin: 30px 0 8px; }
-      p, li { font-size: 16px; color: var(--text); }
-      p.dim, li { color: var(--dim); }
-      p strong, li strong { color: var(--text); }
-      ul { padding-left: 22px; }
-      li { margin: 6px 0; }
-      footer.site {
-        border-top: 1px solid var(--border); margin-top: 48px; padding: 24px 0 40px;
-        color: var(--dim); font-size: 14px; display: flex; flex-wrap: wrap; gap: 10px 26px;
-        align-items: center; justify-content: space-between;
-      }
-      footer.site .links { display: flex; gap: 22px; flex-wrap: wrap; }
-      footer.site a { color: var(--dim); text-decoration: none; font-weight: 600; }
-      footer.site a:hover { color: var(--accent); }
-    </style>
-      <link rel="icon" type="image/svg+xml" href="logo.svg" />
+    <link rel="icon" type="image/svg+xml" href="logo.svg" />
+    <link rel="stylesheet" href="assets/site.css" />
   </head>
   <body>
-    <div class="wrap">
-      <header class="site">
-        <a class="wordmark serif" href="index.html"><img class="wordmark-logo" src="logo.svg" alt="" width="32" height="32" />Freemail<span class="dot">.</span></a>
-        <nav class="site" aria-label="Site" style="display:flex;gap:18px;"><a href="goals.html">Our Goals</a><a href="terms.html">Terms</a><a href="https://mail.freemail.ng/">Sign in</a></nav>
-      </header>
+    <a class="skip" href="#main">Skip to content</a>
 
-      <main>
-        <h1 class="serif">Privacy Policy</h1>
-        <p class="version">Version 2 &middot; Effective 4 November 2026 &middot; The short version: your mail lives on our servers so we can deliver it, automated systems keep it safe, and that is all it is used for. No ads, no analytics, no selling data. There is nothing here to sell it to. The agreement side of this is in our <a href="terms.html">Terms</a>; what we are building towards is on <a href="goals.html">Our Goals</a>.</p>
+    <header class="topbar">
+      <div class="shell topbar__inner">
+        <a class="brand" href="index.html" aria-label="Freemail home">
+          <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+            <rect width="32" height="32" rx="9" fill="currentColor" />
+            <rect x="7.6" y="10.2" width="16.8" height="11.6" rx="2" fill="none" stroke="#132433" stroke-width="1.8" />
+            <path d="M8.4 11.4 16 17l7.6-5.6" fill="none" stroke="#132433" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>freemail<span class="brand__dot">.</span>ng</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <a href="index.html#features">Features</a>
+          <a href="index.html#smtp">Transactional SMTP</a>
+          <a href="index.html#privacy">Privacy</a>
+          <a href="goals.html">Our goals</a>
+        </nav>
+
+        <div class="topbar__actions">
+          <a class="btn btn--ghost btn--sm" href="https://mail.freemail.ng/">Sign in</a>
+          <a class="btn btn--brand btn--sm" href="https://mail.freemail.ng/">Create account</a>
+
+          <details class="menu">
+            <summary aria-label="Menu">
+              <svg class="menu__open" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" /></svg>
+              <svg class="menu__close" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" /></svg>
+            </summary>
+            <div class="menu__panel">
+              <nav class="menu__nav" aria-label="Site">
+                <a href="goals.html">Our goals</a>
+                <a href="privacy.html">Privacy policy</a>
+                <a href="terms.html">Terms</a>
+                <a class="btn btn--ghost btn--block" href="https://mail.freemail.ng/">Sign in</a>
+                <a class="btn btn--brand btn--block" href="https://mail.freemail.ng/">Create account</a>
+              </nav>
+            </div>
+          </details>
+        </div>
+      </div>
+    </header>
+
+    <main class="legal" id="main">
+      <div class="shell shell--narrow">
+        <span class="eyebrow">The short version</span>
+        <h1 class="legal__title">Privacy <span class="serif"><em>policy</em></span>.</h1>
+        <p class="legal__meta">
+          Version 2 &middot; Effective 4 November 2026 &middot; The short version: your mail lives
+          on our servers so we can deliver it, automated systems keep it safe, and that is all it
+          is used for. No ads, no analytics, no selling data. There is nothing here to sell it to.
+          The agreement side of this is in our <a href="terms.html">Terms</a>; what we are building
+          towards is on <a href="goals.html">Our Goals</a>.
+        </p>
 
         <h2>What we collect and store</h2>
         <ul>
@@ -85,10 +86,19 @@
         </ul>
 
         <h2>Cookies and tracking</h2>
-        <p class="dim">There are no advertising or analytics cookies and no third-party trackers, in the app or on this website. The app uses only the essential storage it needs to keep you signed in and remember your settings on your own device.</p>
+        <p>
+          There are no advertising or analytics cookies and no third-party trackers, in the app or
+          on this website. The app uses only the essential storage it needs to keep you signed in
+          and remember your settings on your own device.
+        </p>
 
         <h2>What automated systems do with mail</h2>
-        <p class="dim">Incoming and outgoing mail is processed automatically: spam scoring, authentication checks (SPF, DKIM, DMARC), link-safety analysis, and bounce and abuse detection. This is machine processing to deliver and protect mail. <strong>No human reads your messages</strong>, and message content is never used for advertising or profiling.</p>
+        <p>
+          Incoming and outgoing mail is processed automatically: spam scoring, authentication
+          checks (SPF, DKIM, DMARC), link-safety analysis, and bounce and abuse detection. This is
+          machine processing to deliver and protect mail. <strong>No human reads your messages</strong>,
+          and message content is never used for advertising or profiling.
+        </p>
 
         <h2>What we never do</h2>
         <ul>
@@ -99,7 +109,12 @@
         </ul>
 
         <h2>Who else sees data</h2>
-        <p class="dim">Email only works by talking to other mail servers: when you send to an outside address, that message goes to the recipient&rsquo;s provider, as with any email service. Beyond that necessary delivery, your data stays on infrastructure we operate. If the law ever compels disclosure, we would have to comply, that has not happened to date.</p>
+        <p>
+          Email only works by talking to other mail servers: when you send to an outside address,
+          that message goes to the recipient&rsquo;s provider, as with any email service. Beyond
+          that necessary delivery, your data stays on infrastructure we operate. If the law ever
+          compels disclosure, we would have to comply, that has not happened to date.
+        </p>
 
         <h2>How long things are kept</h2>
         <ul>
@@ -116,22 +131,70 @@
         </ul>
 
         <h2>Changes</h2>
-        <p class="dim">If this policy changes in a way that matters, we&rsquo;ll announce it in the app and update the version on this page.</p>
+        <p>
+          If this policy changes in a way that matters, we&rsquo;ll announce it in the app and
+          update the version on this page.
+        </p>
 
         <h2>Contact</h2>
-        <p class="dim">Privacy questions and abuse reports: <a href="mailto:abuse@freemail.ng">abuse@freemail.ng</a>.</p>
-      </main>
+        <p>
+          Privacy questions and abuse reports:
+          <a href="mailto:abuse@freemail.ng">abuse@freemail.ng</a>.
+        </p>
+      </div>
+    </main>
 
-      <footer class="site">
-        <span>&copy; 2026 Freemail</span>
-        <span class="links">
-          <a href="index.html">Home</a>
-          <a href="goals.html">Our Goals</a>
-          <a href="terms.html">Terms</a>
-          <a href="privacy.html">Privacy</a>
-          <span>Report abuse: <a href="mailto:abuse@freemail.ng">abuse@freemail.ng</a></span>
-        </span>
-      </footer>
-    </div>
+    <footer class="foot">
+      <div class="shell">
+        <div class="foot__grid">
+          <div>
+            <a class="brand brand--on-deep" href="index.html" aria-label="Freemail home">
+              <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+                <rect width="32" height="32" rx="9" fill="currentColor" />
+                <rect x="7.6" y="10.2" width="16.8" height="11.6" rx="2" fill="none" stroke="#132433" stroke-width="1.8" />
+                <path d="M8.4 11.4 16 17l7.6-5.6" fill="none" stroke="#132433" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>freemail<span class="brand__dot">.</span>ng</span>
+            </a>
+            <p class="foot__tag">Private email on infrastructure we run ourselves. No ads, no tracking, no IP logs.</p>
+          </div>
+
+          <div>
+            <h4>Product</h4>
+            <ul>
+              <li><a href="index.html#features">Features</a></li>
+              <li><a href="index.html#smtp">Transactional SMTP</a></li>
+              <li><a href="index.html#features">Custom domains</a></li>
+              <li><a href="index.html#smtp">IMAP &amp; SMTP setup</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Trust</h4>
+            <ul>
+              <li><a href="goals.html">Our goals</a></li>
+              <li><a href="privacy.html">Privacy policy</a></li>
+              <li><a href="terms.html">Terms</a></li>
+              <li><a href="mailto:abuse@freemail.ng">Report abuse</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Contact</h4>
+            <ul>
+              <li><a href="https://mail.freemail.ng/">Mail app</a></li>
+              <li><a href="https://mail.freemail.ng/">Sign in</a></li>
+              <li><a href="https://mail.freemail.ng/">Create account</a></li>
+              <li><a href="mailto:abuse@freemail.ng">abuse@freemail.ng</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="foot__base">
+          <span>&copy; 2026 Freemail. Built and run in-house.</span>
+          <span>Made for people, not for adverts.</span>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
